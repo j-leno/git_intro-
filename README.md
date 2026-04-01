@@ -1,3 +1,5 @@
 "Jordan Leonard" 
 "leonajor@oregonstate.edu" 
 "Black" 
+"1337" 
+"Tyr" 
